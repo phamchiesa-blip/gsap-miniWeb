@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: borrder-box;
+     /* font-family: "Lucida Console", "Courier New", monospace */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+   overflow-x: hidden;
+    height: 100%;
+    width: 100%;
+}
+
+section {
+    width: 100%;
+    height: 100%;
+    /* background-color: bisque; */
+    position: relative;
+}
+
+nav {
+    display: flex;
+    padding: 40px 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 50px;
+}
+
+nav h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.part2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+nav button {
+    padding: 10px 8px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+.center {
+    padding: 70px 70px;
+    height: 80%;
+    width: 100%;
+    display: flex;
+}
+
+.sub-title {
+    font-size: 70px;
+    line-height: 1.2;
+    font-family: "Lucida Console", "Courier New", monospace
+}
+
+.desc {
+    padding: 30px 0;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.center-part1 {
+    height: 100%;
+    width: 50%;
+}
+
+.center-part1 button {
+    background-color: black;
+    color: aliceblue;
+    border-radius: 10px;
+    padding: 22px 40px;
+    font-size: 25px;
+    font-weight: 600;
+    border: none;
+}
+
+.center-part2 {
+    height: 100%;
+    width: 50%;
+}
+
+.center-part2 img {
+    width: 40vw;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section1_bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -100px;
+    padding: 0 70px;
+}
+
+.amazon, .dribble {
+    height: 60px;
+}
+
+.yt, .nf, .zoom {
+    height: 30px;
+}
+
+.services {
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.services h1 {
+    font-size: 50px;
+    font-weight: 400;
+    background-color: rgba(0, 128, 0, 0.428);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.container {
+    height: 80%;
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.element {
+    height: 400px;
+    width: 40%;
+    border: none;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    margin-bottom: 20px;
+    box-shadow: 0px 10px 0px rgba(128, 128, 128, 0.322);
+    display: flex;
+    justify-content: space-between;
+}
+
+.element-black {
+    height: 400px;
+    width: 40%;
+    border: none;
+    border-radius: 20px;
+    background-color: black;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.element h2, .element-black h2{
+    padding: 60px;
+    font-family: "Lucida Console", "Courier New", monospace
+}
+
+.element-black {
+    color: white;
+}
+
+.element-part {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.element-part h2 {
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.element-part h4 {
+    margin-top: 150px;
+    padding: 0 0 70px 65px;
+    font-size: 20px;
+}
+
+.element-black .element-part h4 {
+      margin-top: 150px;
+    padding: 0 0 70px 65px;
+    font-size: 20px;
+}
+
+.element-part h4 i {
+    padding: 5px;
+    border-radius: 50%;
+    color: white;
+    background-color: black;
+}
+
+.element-black .element-part h4 i {
+    padding: 5px;
+    border-radius: 50%;
+    color: black;
+    background-color: whitesmoke;
+}
+
+.element-part2 {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    font-size: 100px;
+}
